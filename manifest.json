@@ -1,0 +1,27 @@
+{
+  "name": "무인양품 세일",
+  "short_name": "무인양품 세일",
+  "description": "무인양품(MUJI) 한국 공식 온라인스토어의 세일 상품(성인 의류·잡화·생활용품·침구·식품·뷰티)을 매일 10시·19시에 자동 갱신해 보여주는 앱",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f4f6",
+  "theme_color": "#7f0019",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+_site/
+.DS_Store
+Thumbs.db
+.cache/
+
+# 워크플로 파일은 GitHub 웹에서 직접 추가한다 (Pickle GitHub App에 workflows 권한이 없음)
+.github/workflows/update.yml
+.github/workflows/deploy-ui.yml
