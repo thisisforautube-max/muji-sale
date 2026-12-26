@@ -1,9 +1,9 @@
-/* 무인양품 세일 PWA Service Worker (muji-sale-pwa-v1)
+/* 무인양품 세일 PWA Service Worker (muji-sale-pwa-v2: 특이사항 상단 '추가됨' 시각 한 줄)
  * - data.json : network-first (최신 데이터 우선, 오프라인일 때 캐시)
  * - 페이지/정적 파일 : network-first for navigation, cache-first for others
  * - 외부 이미지(product.mujikorea.co.kr 등)는 그대로 통과
  */
-var CACHE_NAME = 'muji-sale-pwa-v1';
+var CACHE_NAME = 'muji-sale-pwa-v2';
 var APP_SHELL = [
   './',
   './index.html',
