@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26 12:36 KST",
- "generated_at_iso": "2026-12-26T12:36:34+09:00",
- "prev_label": "",
+ "generated_at": "2026-12-26 19:23 KST",
+ "generated_at_iso": "2026-12-26T19:23:21+09:00",
+ "prev_label": "12/26 12:36 기준",
  "count": 249,
  "counts": {
   "total": 249,
@@ -22,6 +22,7 @@
    "뷰티": 8
   }
  },
+ "specials_updated_at": "",
  "products": [
   {
    "id": "muji-95671",
@@ -4083,9 +4084,7 @@
     "라이트브라운"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4547315585632/4547315585632_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/1002675",
    "saving": 12000,
    "discount": 30.1,
@@ -4112,9 +4111,7 @@
     "라이트그레이"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584274145/4550584274145_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/98881",
    "saving": 12000,
    "discount": 30.1,
@@ -4877,7 +4874,9 @@
    "sizes": [],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/4550583993061/4550583993061_1260.jpg",
-   "flags": [],
+   "flags": [
+    "품절임박"
+   ],
    "url": "https://mujikorea.co.kr/products/view/101211",
    "saving": 1000,
    "discount": 25.6,
@@ -7028,9 +7027,7 @@
     "차콜그레이"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550723325080/4550723325080_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/1006695",
    "saving": 2000,
    "discount": 15.5,
@@ -7556,7 +7553,6 @@
    "sale_date": "2026-12-26 12:36"
   }
  ],
- "specials_updated_at": "",
  "specials": {
   "new": [],
   "drops": [],
