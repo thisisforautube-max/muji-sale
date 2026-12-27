@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27 10:45 KST",
- "generated_at_iso": "2026-12-27T10:45:08+09:00",
+ "generated_at": "2026-12-27 19:24 KST",
+ "generated_at_iso": "2026-12-27T19:24:54+09:00",
  "prev_label": "12/26 19:23 최종",
  "count": 244,
  "counts": {
@@ -167,7 +167,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584090035/4550584090035_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/98022",
    "saving": 20000,
@@ -1269,9 +1270,7 @@
    "sizes": [],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/8809765602694/NEW/8809765602694.png",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/101593",
    "saving": 21500,
    "discount": 50.1,
@@ -4451,9 +4450,7 @@
     "베이지 체크"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584273810/4550584273810_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/98853",
    "saving": 19500,
    "discount": 30.0,

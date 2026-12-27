@@ -1,8 +1,8 @@
 {
- "captured_at": "2026-12-26 19:23 KST",
- "captured_at_iso": "2026-12-26T19:23:21+09:00",
- "label": "12/26 19:23 최종",
- "count": 249,
+ "captured_at": "2026-12-27 19:24 KST",
+ "captured_at_iso": "2026-12-27T19:24:54+09:00",
+ "label": "12/27 19:24 최종",
+ "count": 244,
  "products": {
   "muji-95671": {
    "id": "muji-95671",
@@ -2435,28 +2435,6 @@
    "img": "https://product.mujikorea.co.kr/images/products/4550584382710/4550584382710_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1003240"
   },
-  "muji-98071": {
-   "id": "muji-98071",
-   "pids": [
-    98071
-   ],
-   "name": "여성 발열면 하이넥 긴소매 티셔츠",
-   "cat": "의류",
-   "sub": "이너웨어",
-   "gender": "WOMEN",
-   "price": 9900,
-   "old": 14900,
-   "discount": 33.6,
-   "sizes": [
-    "M"
-   ],
-   "colors": [
-    "오프화이트"
-   ],
-   "thumb": "thumbs/muji-98071.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550584096990/4550584096990_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/98071"
-  },
   "muji-98075": {
    "id": "muji-98075",
    "pids": [
@@ -3108,50 +3086,6 @@
    "thumb": "thumbs/g-2b4dca2884.jpg",
    "img": "https://product.mujikorea.co.kr/images/products/4550723388900/4550723388900_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1006307"
-  },
-  "muji-1002675": {
-   "id": "muji-1002675",
-   "pids": [
-    1002675
-   ],
-   "name": "면 플란넬 매트리스 커버 라이트브라운 S",
-   "cat": "침구",
-   "sub": "침구",
-   "gender": "",
-   "price": 27900,
-   "old": 39900,
-   "discount": 30.1,
-   "sizes": [
-    "S"
-   ],
-   "colors": [
-    "라이트브라운"
-   ],
-   "thumb": "thumbs/muji-1002675.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4547315585632/4547315585632_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/1002675"
-  },
-  "muji-98881": {
-   "id": "muji-98881",
-   "pids": [
-    98881
-   ],
-   "name": "면 플란넬 매트리스 커버 라이트그레이 S",
-   "cat": "침구",
-   "sub": "침구",
-   "gender": "",
-   "price": 27900,
-   "old": 39900,
-   "discount": 30.1,
-   "sizes": [
-    "S"
-   ],
-   "colors": [
-    "라이트그레이"
-   ],
-   "thumb": "thumbs/muji-98881.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550584274145/4550584274145_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/98881"
   },
   "g-f365cb2e79": {
    "id": "g-f365cb2e79",
@@ -4107,29 +4041,6 @@
    "img": "https://product.mujikorea.co.kr/images/products/4548076858331/4548076858331_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1003369"
   },
-  "muji-1003602": {
-   "id": "muji-1003602",
-   "pids": [
-    1003602
-   ],
-   "name": "워셔블 와플 니트 크루넥 스웨터",
-   "cat": "의류",
-   "sub": "니트",
-   "gender": "MEN",
-   "price": 37900,
-   "old": 49900,
-   "discount": 24.0,
-   "sizes": [
-    "L"
-   ],
-   "colors": [
-    "그레이",
-    "블랙"
-   ],
-   "thumb": "thumbs/muji-1003602.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4548076076292/4548076076292_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/1003602"
-  },
   "muji-1004167": {
    "id": "muji-1004167",
    "pids": [
@@ -4669,26 +4580,6 @@
    "thumb": "thumbs/muji-1006105.jpg",
    "img": "https://product.mujikorea.co.kr/images/products/4549337390386/4549337390386_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1006105"
-  },
-  "muji-1006359": {
-   "id": "muji-1006359",
-   "pids": [
-    1006359
-   ],
-   "name": "진드기 방지 그레이 덕 깃털 얇은 이불 · SD",
-   "cat": "침구",
-   "sub": "침구",
-   "gender": "",
-   "price": 119000,
-   "old": 149000,
-   "discount": 20.1,
-   "sizes": [
-    "SD"
-   ],
-   "colors": [],
-   "thumb": "thumbs/muji-1006359.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550723318709/4550723318709_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/1006359"
   },
   "muji-1004933": {
    "id": "muji-1004933",
@@ -5378,7 +5269,6 @@
     1006696,
     1006697,
     1006698,
-    1006711,
     1006829
    ],
    "name": "탄탄하게 받쳐 주는 슬리퍼",
