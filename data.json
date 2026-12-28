@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-27 19:24 KST",
- "generated_at_iso": "2026-12-27T19:24:54+09:00",
- "prev_label": "12/26 19:23 최종",
- "count": 244,
+ "generated_at": "2026-12-28 10:55 KST",
+ "generated_at_iso": "2026-12-28T10:55:07+09:00",
+ "prev_label": "12/27 19:24 최종",
+ "count": 242,
  "counts": {
-  "total": 244,
+  "total": 242,
   "men": 66,
   "unisex": 30,
   "women": 62,
   "by_cat": {
    "의류": 128,
    "잡화": 30,
-   "침구": 27,
+   "침구": 26,
    "패브릭": 1,
    "주방용품": 6,
    "생활용품": 7,
@@ -19,10 +19,10 @@
    "문구": 25,
    "가전/디지털": 1,
    "식품": 7,
-   "뷰티": 8
+   "뷰티": 7
   }
  },
- "specials_updated_at": "",
+ "specials_updated_at": "2026-12-28 10:55 KST",
  "products": [
   {
    "id": "muji-95671",
@@ -1252,29 +1252,6 @@
    "saving": 20000,
    "discount": 50.1,
    "thumb": "thumbs/muji-97682@19900.jpg",
-   "first_seen": "2026-12-26",
-   "last_drop_at": "2026-12-26 12:36",
-   "sale_date": "2026-12-26 12:36"
-  },
-  {
-   "id": "muji-101593",
-   "pids": [
-    101593
-   ],
-   "name": "블렌드 에센셜 오일 편백 30ml",
-   "cat": "뷰티",
-   "sub": "아로마",
-   "gender": "",
-   "price": 21400,
-   "old": 42900,
-   "sizes": [],
-   "colors": [],
-   "img": "https://product.mujikorea.co.kr/images/products/8809765602694/NEW/8809765602694.png",
-   "flags": [],
-   "url": "https://mujikorea.co.kr/products/view/101593",
-   "saving": 21500,
-   "discount": 50.1,
-   "thumb": "thumbs/muji-101593.jpg",
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
@@ -3147,7 +3124,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4547315589746/4547315589746_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/1003041",
    "saving": 5000,
@@ -3276,7 +3254,6 @@
    "colors": [
     "블랙",
     "그레이",
-    "라이트핑크",
     "오프화이트"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584514821/4550584514821_1260.jpg",
@@ -4111,36 +4088,6 @@
    "sale_date": "2026-12-26 12:36"
   },
   {
-   "id": "g-f50c404097",
-   "pids": [
-    98890,
-    1002680
-   ],
-   "name": "면 플란넬 매트리스 커버 네이비 D",
-   "cat": "침구",
-   "sub": "침구",
-   "gender": "",
-   "price": 34900,
-   "old": 49900,
-   "sizes": [
-    "D"
-   ],
-   "colors": [
-    "네이비"
-   ],
-   "img": "https://product.mujikorea.co.kr/images/products/4550584274244/4550584274244_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
-   "url": "https://mujikorea.co.kr/products/view/98890",
-   "saving": 15000,
-   "discount": 30.1,
-   "thumb": "thumbs/g-f50c404097.jpg",
-   "first_seen": "2026-12-26",
-   "last_drop_at": "2026-12-26 12:36",
-   "sale_date": "2026-12-26 12:36"
-  },
-  {
    "id": "muji-1002634",
    "pids": [
     1002634
@@ -4226,6 +4173,35 @@
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
+  },
+  {
+   "id": "muji-98890",
+   "pids": [
+    98890
+   ],
+   "name": "면 플란넬 매트리스 커버 네이비 D",
+   "cat": "침구",
+   "sub": "침구",
+   "gender": "",
+   "price": 34900,
+   "old": 49900,
+   "sizes": [
+    "D"
+   ],
+   "colors": [
+    "네이비"
+   ],
+   "img": "https://product.mujikorea.co.kr/images/products/4550584274244/4550584274244_1260.jpg",
+   "flags": [
+    "품절임박"
+   ],
+   "url": "https://mujikorea.co.kr/products/view/98890",
+   "saving": 15000,
+   "discount": 30.1,
+   "thumb": "thumbs/muji-98890.jpg",
+   "first_seen": "2026-12-28",
+   "last_drop_at": "2026-12-28 10:55",
+   "sale_date": "2026-12-28 10:55"
   },
   {
    "id": "g-3751c548a1",
@@ -4428,33 +4404,6 @@
    "saving": 19500,
    "discount": 30.0,
    "thumb": "thumbs/g-cc853f4b27.jpg",
-   "first_seen": "2026-12-26",
-   "last_drop_at": "2026-12-26 12:36",
-   "sale_date": "2026-12-26 12:36"
-  },
-  {
-   "id": "muji-98853",
-   "pids": [
-    98853
-   ],
-   "name": "면 플란넬 이불 커버 베이지체크 Q",
-   "cat": "침구",
-   "sub": "침구",
-   "gender": "",
-   "price": 45400,
-   "old": 64900,
-   "sizes": [
-    "Q"
-   ],
-   "colors": [
-    "베이지 체크"
-   ],
-   "img": "https://product.mujikorea.co.kr/images/products/4550584273810/4550584273810_1260.jpg",
-   "flags": [],
-   "url": "https://mujikorea.co.kr/products/view/98853",
-   "saving": 19500,
-   "discount": 30.0,
-   "thumb": "thumbs/muji-98853.jpg",
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
@@ -4918,7 +4867,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4547315566150/4547315566150_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/1002023",
    "saving": 10000,
@@ -5825,7 +5775,9 @@
     "화이트그레이"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550583992903/4550583992903_1260.jpg",
-   "flags": [],
+   "flags": [
+    "품절임박"
+   ],
    "url": "https://mujikorea.co.kr/products/view/101198",
    "saving": 1000,
    "discount": 20.4,
@@ -6863,9 +6815,7 @@
    "pids": [
     1006695,
     1006696,
-    1006697,
-    1006698,
-    1006829
+    1006698
    ],
    "name": "탄탄하게 받쳐 주는 슬리퍼",
    "cat": "패브릭",
@@ -6874,20 +6824,16 @@
    "price": 10900,
    "old": 12900,
    "sizes": [
-    "M",
     "L",
     "XL",
     "XXL"
    ],
    "colors": [
     "라이트베이지",
-    "브라운",
-    "차콜그레이"
+    "브라운"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550723325080/4550723325080_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/1006695",
    "saving": 2000,
    "discount": 15.5,
@@ -7022,7 +6968,6 @@
     "그린 체크",
     "다크네이비 체크",
     "라벤더 체크",
-    "레드 체크",
     "스모키그린 체크",
     "스모키핑크 체크",
     "아이보리"
@@ -7056,7 +7001,6 @@
    ],
    "colors": [
     "그레이",
-    "그레이 체크",
     "그린 체크",
     "네이비",
     "다크네이비 체크",
@@ -7414,139 +7358,110 @@
   }
  ],
  "specials": {
-  "new": [],
+  "new": [
+   {
+    "id": "muji-98890",
+    "pids": [
+     98890
+    ],
+    "name": "면 플란넬 매트리스 커버 네이비 D",
+    "cat": "침구",
+    "sub": "침구",
+    "gender": "",
+    "price": 34900,
+    "old": 49900,
+    "discount": 30.1,
+    "saving": 15000,
+    "sizes": [
+     "D"
+    ],
+    "colors": [
+     "네이비"
+    ],
+    "thumb": "thumbs/muji-98890.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550584274244/4550584274244_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/98890",
+    "sale_date": "2026-12-28 10:55"
+   }
+  ],
   "drops": [],
   "gone": [
    {
-    "id": "muji-98881",
+    "id": "g-f50c404097",
     "pids": [
-     98881
+     98890,
+     1002680
     ],
-    "name": "면 플란넬 매트리스 커버 라이트그레이 S",
+    "name": "면 플란넬 매트리스 커버 네이비 D",
     "cat": "침구",
     "sub": "침구",
     "gender": "",
-    "price": 27900,
-    "old": 39900,
-    "discount": 30.1,
-    "sizes": [
-     "S"
-    ],
-    "colors": [
-     "라이트그레이"
-    ],
-    "thumb": "thumbs/muji-98881.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4550584274145/4550584274145_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/98881",
-    "reason": "sold_out",
-    "prev_price": 27900,
-    "current_price": null,
-    "in_stock": false,
-    "current_sizes": []
-   },
-   {
-    "id": "muji-1002675",
-    "pids": [
-     1002675
-    ],
-    "name": "면 플란넬 매트리스 커버 라이트브라운 S",
-    "cat": "침구",
-    "sub": "침구",
-    "gender": "",
-    "price": 27900,
-    "old": 39900,
-    "discount": 30.1,
-    "sizes": [
-     "S"
-    ],
-    "colors": [
-     "라이트브라운"
-    ],
-    "thumb": "thumbs/muji-1002675.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4547315585632/4547315585632_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/1002675",
-    "reason": "sold_out",
-    "prev_price": 27900,
-    "current_price": null,
-    "in_stock": false,
-    "current_sizes": []
-   },
-   {
-    "id": "muji-98071",
-    "pids": [
-     98071
-    ],
-    "name": "여성 발열면 하이넥 긴소매 티셔츠",
-    "cat": "의류",
-    "sub": "이너웨어",
-    "gender": "WOMEN",
-    "price": 9900,
-    "old": 14900,
-    "discount": 33.6,
-    "sizes": [
-     "M"
-    ],
-    "colors": [
-     "오프화이트"
-    ],
-    "thumb": "thumbs/muji-98071.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4550584096990/4550584096990_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/98071",
-    "reason": "sold_out",
-    "prev_price": 9900,
-    "current_price": null,
-    "in_stock": false,
-    "current_sizes": []
-   },
-   {
-    "id": "muji-1003602",
-    "pids": [
-     1003602
-    ],
-    "name": "워셔블 와플 니트 크루넥 스웨터",
-    "cat": "의류",
-    "sub": "니트",
-    "gender": "MEN",
-    "price": 37900,
+    "price": 34900,
     "old": 49900,
-    "discount": 24.0,
+    "discount": 30.1,
     "sizes": [
-     "L"
+     "D"
     ],
     "colors": [
-     "그레이",
-     "블랙"
+     "네이비"
     ],
-    "thumb": "thumbs/muji-1003602.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4548076076292/4548076076292_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/1003602",
+    "thumb": "thumbs/g-f50c404097.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550584274244/4550584274244_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/98890",
+    "reason": "size_out",
+    "prev_price": 34900,
+    "current_price": 34900,
+    "in_stock": true,
+    "current_sizes": [
+     "D"
+    ]
+   },
+   {
+    "id": "muji-98853",
+    "pids": [
+     98853
+    ],
+    "name": "면 플란넬 이불 커버 베이지체크 Q",
+    "cat": "침구",
+    "sub": "침구",
+    "gender": "",
+    "price": 45400,
+    "old": 64900,
+    "discount": 30.0,
+    "sizes": [
+     "Q"
+    ],
+    "colors": [
+     "베이지 체크"
+    ],
+    "thumb": "thumbs/muji-98853.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550584273810/4550584273810_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/98853",
     "reason": "sold_out",
-    "prev_price": 37900,
+    "prev_price": 45400,
     "current_price": null,
     "in_stock": false,
     "current_sizes": []
    },
    {
-    "id": "muji-1006359",
+    "id": "muji-101593",
     "pids": [
-     1006359
+     101593
     ],
-    "name": "진드기 방지 그레이 덕 깃털 얇은 이불 · SD",
-    "cat": "침구",
-    "sub": "침구",
+    "name": "블렌드 에센셜 오일 편백 30ml",
+    "cat": "뷰티",
+    "sub": "아로마",
     "gender": "",
-    "price": 119000,
-    "old": 149000,
-    "discount": 20.1,
-    "sizes": [
-     "SD"
-    ],
+    "price": 21400,
+    "old": 42900,
+    "discount": 50.1,
+    "sizes": [],
     "colors": [],
-    "thumb": "thumbs/muji-1006359.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4550723318709/4550723318709_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/1006359",
+    "thumb": "thumbs/muji-101593.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/8809765602694/NEW/8809765602694.png",
+    "url": "https://mujikorea.co.kr/products/view/101593",
     "reason": "sold_out",
-    "prev_price": 119000,
+    "prev_price": 21400,
     "current_price": null,
     "in_stock": false,
     "current_sizes": []
