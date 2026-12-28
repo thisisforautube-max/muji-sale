@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28 10:55 KST",
- "generated_at_iso": "2026-12-28T10:55:07+09:00",
+ "generated_at": "2026-12-28 19:42 KST",
+ "generated_at_iso": "2026-12-28T19:42:43+09:00",
  "prev_label": "12/27 19:24 최종",
  "count": 242,
  "counts": {
@@ -44,7 +44,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550583087234/4550583087234_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/95671",
    "saving": 50000,
@@ -167,8 +168,7 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584090035/4550584090035_1260.jpg",
    "flags": [
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/98022",
    "saving": 20000,
@@ -583,6 +583,7 @@
    "price": 17900,
    "old": 39900,
    "sizes": [
+    "M",
     "L"
    ],
    "colors": [
@@ -1435,7 +1436,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4548076102755/4548076102755_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/1004305",
    "saving": 30000,
@@ -2055,7 +2057,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584685507/4550584685507_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/97330",
    "saving": 15000,
@@ -4735,9 +4738,7 @@
    "sizes": [],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/4550583993061/4550583993061_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/101211",
    "saving": 1000,
    "discount": 25.6,
@@ -5506,9 +5507,7 @@
    ],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/4550723318693/4550723318693_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/1006358",
    "saving": 30000,
    "discount": 23.3,
@@ -6815,7 +6814,10 @@
    "pids": [
     1006695,
     1006696,
-    1006698
+    1006698,
+    1006711,
+    1006712,
+    1006828
    ],
    "name": "탄탄하게 받쳐 주는 슬리퍼",
    "cat": "패브릭",
@@ -6824,16 +6826,20 @@
    "price": 10900,
    "old": 12900,
    "sizes": [
+    "M",
     "L",
     "XL",
     "XXL"
    ],
    "colors": [
     "라이트베이지",
-    "브라운"
+    "브라운",
+    "차콜그레이"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550723325080/4550723325080_1260.jpg",
-   "flags": [],
+   "flags": [
+    "품절임박"
+   ],
    "url": "https://mujikorea.co.kr/products/view/1006695",
    "saving": 2000,
    "discount": 15.5,
@@ -6968,6 +6974,7 @@
     "그린 체크",
     "다크네이비 체크",
     "라벤더 체크",
+    "레드 체크",
     "스모키그린 체크",
     "스모키핑크 체크",
     "아이보리"
@@ -7001,10 +7008,12 @@
    ],
    "colors": [
     "그레이",
+    "그레이 체크",
     "그린 체크",
     "네이비",
     "다크네이비 체크",
-    "다크브라운 체크"
+    "다크브라운 체크",
+    "레드 체크"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550723608732/4550723608732_1260.jpg",
    "flags": [],
@@ -7345,9 +7354,7 @@
    "sizes": [],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/4550344488775/4550344488775_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/100396",
    "saving": 1000,
    "discount": 5.9,
