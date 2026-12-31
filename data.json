@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31 10:47 KST",
- "generated_at_iso": "2026-12-31T10:47:37+09:00",
+ "generated_at": "2026-12-31 19:40 KST",
+ "generated_at_iso": "2026-12-31T19:40:05+09:00",
  "prev_label": "12/30 19:37 최종",
  "count": 185,
  "counts": {
@@ -520,8 +520,7 @@
    "img": "https://product.mujikorea.co.kr/images/products/4550584361951/4550584361951_1260.jpg",
    "flags": [
     "LABO",
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/95792",
    "saving": 119100,
@@ -1723,8 +1722,7 @@
    "img": "https://product.mujikorea.co.kr/images/products/4550584368295/4550584368295_1260.jpg",
    "flags": [
     "LABO",
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/95782",
    "saving": 45000,
@@ -1845,6 +1843,7 @@
    "price": 79900,
    "old": 159000,
    "sizes": [
+    "M",
     "L",
     "XL"
    ],
@@ -1854,8 +1853,7 @@
    "img": "https://product.mujikorea.co.kr/images/products/4550584366253/4550584366253_1260.jpg",
    "flags": [
     "LABO",
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/95831",
    "saving": 79100,
@@ -2795,8 +2793,7 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550583062668/4550583062668_1260.jpg",
    "flags": [
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/97759",
    "saving": 20000,
@@ -2979,9 +2976,10 @@
    "old": 24900,
    "sizes": [],
    "colors": [
+    "블랙",
     "블루"
    ],
-   "img": "https://product.mujikorea.co.kr/images/products/4550584100826/4550584100826_1260.jpg",
+   "img": "https://product.mujikorea.co.kr/images/products/4550584100819/4550584100819_1260.jpg",
    "flags": [
     "LAST PIECE",
     "가격인하"
@@ -3320,7 +3318,8 @@
    "price": 19900,
    "old": 29900,
    "sizes": [
-    "M"
+    "M",
+    "L"
    ],
    "colors": [
     "그레이",
@@ -3351,6 +3350,7 @@
    "price": 19900,
    "old": 29900,
    "sizes": [
+    "S",
     "M"
    ],
    "colors": [
@@ -5620,9 +5620,7 @@
    "sizes": [],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/4550182960501/4550182960501_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/99709",
    "saving": 10000,
    "discount": 20.0,

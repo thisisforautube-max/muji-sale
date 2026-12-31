@@ -1,8 +1,8 @@
 {
- "captured_at": "2026-12-30 19:37 KST",
- "captured_at_iso": "2026-12-30T19:37:03+09:00",
- "label": "12/30 19:37 최종",
- "count": 186,
+ "captured_at": "2026-12-31 19:40 KST",
+ "captured_at_iso": "2026-12-31T19:40:05+09:00",
+ "label": "12/31 19:40 최종",
+ "count": 185,
  "products": {
   "muji-95671": {
    "id": "muji-95671",
@@ -308,6 +308,7 @@
    "old": 99900,
    "discount": 60.1,
    "sizes": [
+    "S",
     "M",
     "L",
     "XL"
@@ -1404,14 +1405,14 @@
    "discount": 49.7,
    "sizes": [
     "M",
-    "L"
+    "L",
+    "XL"
    ],
    "colors": [
-    "블랙",
-    "오프화이트"
+    "블랙"
    ],
    "thumb": "thumbs/muji-95831.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550584366215/4550584366215_1260.jpg",
+   "img": "https://product.mujikorea.co.kr/images/products/4550584366253/4550584366253_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/95831"
   },
   "muji-1002506": {
@@ -1665,7 +1666,7 @@
    "old": 349000,
    "discount": 43.0,
    "sizes": [
-    "L"
+    "XL"
    ],
    "colors": [
     "다크브라운"
@@ -2268,10 +2269,11 @@
    "discount": 36.1,
    "sizes": [],
    "colors": [
+    "블랙",
     "블루"
    ],
    "thumb": "thumbs/muji-97375.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550584100826/4550584100826_1260.jpg",
+   "img": "https://product.mujikorea.co.kr/images/products/4550584100819/4550584100819_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/97375"
   },
   "muji-1003696": {
@@ -2525,7 +2527,8 @@
    "old": 29900,
    "discount": 33.4,
    "sizes": [
-    "M"
+    "M",
+    "L"
    ],
    "colors": [
     "그레이",
@@ -2549,6 +2552,7 @@
    "old": 29900,
    "discount": 33.4,
    "sizes": [
+    "S",
     "M"
    ],
    "colors": [
@@ -2771,6 +2775,7 @@
     1006290,
     1006294,
     1006295,
+    1006296,
     1006297
    ],
    "name": "면 플란넬 베개 커버",
@@ -2787,6 +2792,7 @@
     "그레이",
     "그린 체크",
     "다크차콜그레이 체크",
+    "라이트브라운",
     "오렌지 체크"
    ],
    "thumb": "thumbs/g-35a0382265.jpg",
@@ -4096,6 +4102,28 @@
    "img": "https://product.mujikorea.co.kr/images/products/4548076174004/4548076174004_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1005070"
   },
+  "muji-1001625": {
+   "id": "muji-1001625",
+   "pids": [
+    1001625
+   ],
+   "name": "발수 후드 재킷",
+   "cat": "의류",
+   "sub": "아우터",
+   "gender": "MEN",
+   "price": 39900,
+   "old": 49900,
+   "discount": 20.0,
+   "sizes": [
+    "XXL"
+   ],
+   "colors": [
+    "아이보리"
+   ],
+   "thumb": "thumbs/muji-1001625.jpg",
+   "img": "https://product.mujikorea.co.kr/images/products/4547315496457/4547315496457_1260.jpg",
+   "url": "https://mujikorea.co.kr/products/view/1001625"
+  },
   "muji-1004933": {
    "id": "muji-1004933",
    "pids": [
@@ -4459,28 +4487,6 @@
    "img": "https://product.mujikorea.co.kr/images/products/4548076804826/4548076804826_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1003484"
   },
-  "muji-95706": {
-   "id": "muji-95706",
-   "pids": [
-    95706
-   ],
-   "name": "케이폭 혼방 와이드 팬츠",
-   "cat": "의류",
-   "sub": "팬츠",
-   "gender": "MEN",
-   "price": 49900,
-   "old": 59900,
-   "discount": 16.7,
-   "sizes": [
-    "S"
-   ],
-   "colors": [
-    "머스터드"
-   ],
-   "thumb": "thumbs/muji-95706.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550584218521/4550584218521_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/95706"
-  },
   "muji-96425": {
    "id": "muji-96425",
    "pids": [
@@ -4528,31 +4534,6 @@
    "thumb": "thumbs/muji-1003398.jpg",
    "img": "https://product.mujikorea.co.kr/images/products/4548076889120/4548076889120_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1003398"
-  },
-  "muji-1002155": {
-   "id": "muji-1002155",
-   "pids": [
-    1002155
-   ],
-   "name": "케이폭 혼방 데님 블루종",
-   "cat": "의류",
-   "sub": "아우터",
-   "gender": "MEN",
-   "price": 69900,
-   "old": 79900,
-   "discount": 12.5,
-   "sizes": [
-    "M",
-    "L",
-    "XL"
-   ],
-   "colors": [
-    "다크네이비",
-    "블루"
-   ],
-   "thumb": "thumbs/muji-1002155.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4547315499885/4547315499885_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/1002155"
   }
  }
 }
