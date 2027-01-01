@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01 10:54 KST",
- "generated_at_iso": "2027-01-01T10:54:19+09:00",
+ "generated_at": "2027-01-01 19:39 KST",
+ "generated_at_iso": "2027-01-01T19:39:28+09:00",
  "prev_label": "12/31 19:40 최종",
  "count": 188,
  "counts": {
@@ -778,9 +778,7 @@
    "sizes": [],
    "colors": [],
    "img": "https://product.mujikorea.co.kr/images/products/8809765602632/NEW/8809765602632.png",
-   "flags": [
-    "품절임박"
-   ],
+   "flags": [],
    "url": "https://mujikorea.co.kr/products/view/101599",
    "saving": 9000,
    "discount": 50.3,
@@ -1846,8 +1844,7 @@
    "img": "https://product.mujikorea.co.kr/images/products/4547315880034/4547315880034_1260.jpg",
    "flags": [
     "LABO",
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/1003031",
    "saving": 74100,
@@ -4409,8 +4406,7 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584009495/4550584009495_1260.jpg",
    "flags": [
-    "가격인하",
-    "품절임박"
+    "가격인하"
    ],
    "url": "https://mujikorea.co.kr/products/view/98000",
    "saving": 20000,
