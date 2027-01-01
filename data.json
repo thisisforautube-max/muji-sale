@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-31 19:40 KST",
- "generated_at_iso": "2026-12-31T19:40:05+09:00",
- "prev_label": "12/30 19:37 최종",
- "count": 185,
+ "generated_at": "2027-01-01 10:54 KST",
+ "generated_at_iso": "2027-01-01T10:54:19+09:00",
+ "prev_label": "12/31 19:40 최종",
+ "count": 188,
  "counts": {
-  "total": 185,
-  "men": 65,
+  "total": 188,
+  "men": 67,
   "unisex": 30,
-  "women": 61,
+  "women": 62,
   "by_cat": {
-   "의류": 126,
+   "의류": 129,
    "잡화": 30,
-   "침구": 18,
+   "침구": 17,
    "가구": 4,
    "문구": 2,
-   "뷰티": 5
+   "뷰티": 6
   }
  },
- "specials_updated_at": "2026-12-31 10:47 KST",
+ "specials_updated_at": "2027-01-01 10:54 KST",
  "products": [
   {
    "id": "muji-95671",
@@ -253,6 +253,7 @@
     "XL"
    ],
    "colors": [
+    "블랙",
     "퍼플",
     "핑크"
    ],
@@ -762,6 +763,31 @@
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
+  },
+  {
+   "id": "muji-101599",
+   "pids": [
+    101599
+   ],
+   "name": "블렌드 에센셜 오일 귀가 10ml",
+   "cat": "뷰티",
+   "sub": "아로마",
+   "gender": "",
+   "price": 8900,
+   "old": 17900,
+   "sizes": [],
+   "colors": [],
+   "img": "https://product.mujikorea.co.kr/images/products/8809765602632/NEW/8809765602632.png",
+   "flags": [
+    "품절임박"
+   ],
+   "url": "https://mujikorea.co.kr/products/view/101599",
+   "saving": 9000,
+   "discount": 50.3,
+   "thumb": "thumbs/muji-101599.jpg",
+   "first_seen": "2027-01-01",
+   "last_drop_at": "2027-01-01 10:54",
+   "sale_date": "2027-01-01 10:54"
   },
   {
    "id": "muji-101600",
@@ -1371,7 +1397,8 @@
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550584957376/4550584957376_1260.jpg",
    "flags": [
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/1001574",
    "saving": 30000,
@@ -1645,7 +1672,6 @@
    "old": 59900,
    "sizes": [
     "230mm",
-    "235mm",
     "245mm"
    ],
    "colors": [
@@ -1853,7 +1879,8 @@
    "img": "https://product.mujikorea.co.kr/images/products/4550584366253/4550584366253_1260.jpg",
    "flags": [
     "LABO",
-    "가격인하"
+    "가격인하",
+    "품절임박"
    ],
    "url": "https://mujikorea.co.kr/products/view/95831",
    "saving": 79100,
@@ -2182,36 +2209,6 @@
    "sale_date": "2026-12-26 12:36"
   },
   {
-   "id": "muji-95809",
-   "pids": [
-    95809
-   ],
-   "name": "캐시미어 혼방 체스터 코트",
-   "cat": "의류",
-   "sub": "아우터",
-   "gender": "MEN",
-   "price": 199000,
-   "old": 349000,
-   "sizes": [
-    "XL"
-   ],
-   "colors": [
-    "다크브라운"
-   ],
-   "img": "https://product.mujikorea.co.kr/images/products/4550584371431/4550584371431_1260.jpg",
-   "flags": [
-    "LABO",
-    "품절임박"
-   ],
-   "url": "https://mujikorea.co.kr/products/view/95809",
-   "saving": 150000,
-   "discount": 43.0,
-   "thumb": "thumbs/muji-95809.jpg",
-   "first_seen": "2026-12-26",
-   "last_drop_at": "2026-12-26 12:36",
-   "sale_date": "2026-12-26 12:36"
-  },
-  {
    "id": "muji-1004172",
    "pids": [
     1004172
@@ -2225,8 +2222,7 @@
    "sizes": [
     "S",
     "M",
-    "L",
-    "XL"
+    "L"
    ],
    "colors": [
     "다크네이비",
@@ -2487,6 +2483,39 @@
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
+  },
+  {
+   "id": "muji-1003391",
+   "pids": [
+    1003391
+   ],
+   "name": "남성 스웨트 긴소매 룸 웨어 세트",
+   "cat": "의류",
+   "sub": "홈웨어",
+   "gender": "MEN",
+   "price": 29900,
+   "old": 49900,
+   "sizes": [
+    "M",
+    "XL"
+   ],
+   "colors": [
+    "베이지",
+    "블랙"
+   ],
+   "img": "https://product.mujikorea.co.kr/images/products/4548076460312/4548076460312_1260.jpg",
+   "flags": [
+    "온라인 한정",
+    "가격인하",
+    "품절임박"
+   ],
+   "url": "https://mujikorea.co.kr/products/view/1003391",
+   "saving": 20000,
+   "discount": 40.1,
+   "thumb": "thumbs/muji-1003391.jpg",
+   "first_seen": "2027-01-01",
+   "last_drop_at": "2027-01-01 10:54",
+   "sale_date": "2027-01-01 10:54"
   },
   {
    "id": "muji-1004304",
@@ -3051,6 +3080,38 @@
    "sale_date": "2026-12-26 12:36"
   },
   {
+   "id": "muji-97939",
+   "pids": [
+    97939
+   ],
+   "name": "남성 발열면 크루넥 반소매 티셔츠",
+   "cat": "의류",
+   "sub": "이너웨어",
+   "gender": "MEN",
+   "price": 9900,
+   "old": 14900,
+   "sizes": [
+    "M"
+   ],
+   "colors": [
+    "블랙"
+   ],
+   "img": "https://product.mujikorea.co.kr/images/products/4550583073695/4550583073695_1260.jpg",
+   "flags": [
+    "가격인하",
+    "LAST PIECE",
+    "온라인 한정",
+    "품절임박"
+   ],
+   "url": "https://mujikorea.co.kr/products/view/97939",
+   "saving": 5000,
+   "discount": 33.6,
+   "thumb": "thumbs/muji-97939.jpg",
+   "first_seen": "2027-01-01",
+   "last_drop_at": "2027-01-01 10:54",
+   "sale_date": "2027-01-01 10:54"
+  },
+  {
    "id": "muji-98075",
    "pids": [
     98075
@@ -3350,7 +3411,6 @@
    "price": 19900,
    "old": 29900,
    "sizes": [
-    "S",
     "M"
    ],
    "colors": [
@@ -3928,35 +3988,6 @@
    "sale_date": "2026-12-26 12:36"
   },
   {
-   "id": "muji-98889",
-   "pids": [
-    98889
-   ],
-   "name": "면 플란넬 매트리스 커버 라이트그레이 D",
-   "cat": "침구",
-   "sub": "침구",
-   "gender": "",
-   "price": 34900,
-   "old": 49900,
-   "sizes": [
-    "D"
-   ],
-   "colors": [
-    "라이트그레이"
-   ],
-   "img": "https://product.mujikorea.co.kr/images/products/4550584274220/4550584274220_1260.jpg",
-   "flags": [
-    "품절임박"
-   ],
-   "url": "https://mujikorea.co.kr/products/view/98889",
-   "saving": 15000,
-   "discount": 30.1,
-   "thumb": "thumbs/muji-98889.jpg",
-   "first_seen": "2026-12-26",
-   "last_drop_at": "2026-12-26 12:36",
-   "sale_date": "2026-12-26 12:36"
-  },
-  {
    "id": "muji-98890",
    "pids": [
     98890
@@ -4358,6 +4389,36 @@
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
+  },
+  {
+   "id": "muji-98000",
+   "pids": [
+    98000
+   ],
+   "name": "남성 정전기 발생이 적은 화이버 긴소매 파자마",
+   "cat": "의류",
+   "sub": "홈웨어",
+   "gender": "MEN",
+   "price": 49900,
+   "old": 69900,
+   "sizes": [
+    "L"
+   ],
+   "colors": [
+    "카키"
+   ],
+   "img": "https://product.mujikorea.co.kr/images/products/4550584009495/4550584009495_1260.jpg",
+   "flags": [
+    "가격인하",
+    "품절임박"
+   ],
+   "url": "https://mujikorea.co.kr/products/view/98000",
+   "saving": 20000,
+   "discount": 28.6,
+   "thumb": "thumbs/muji-98000.jpg",
+   "first_seen": "2027-01-01",
+   "last_drop_at": "2027-01-01 10:54",
+   "sale_date": "2027-01-01 10:54"
   },
   {
    "id": "muji-1002076",
@@ -4830,8 +4891,7 @@
    "price": 18900,
    "old": 24900,
    "sizes": [
-    "S",
-    "L"
+    "S"
    ],
    "colors": [
     "네이비 보더",
@@ -5155,8 +5215,7 @@
    "old": 59900,
    "sizes": [
     "S",
-    "M",
-    "L"
+    "M"
    ],
    "colors": [
     "블랙",
@@ -5297,7 +5356,6 @@
     "XL"
    ],
    "colors": [
-    "네이비",
     "라이트그린"
    ],
    "img": "https://product.mujikorea.co.kr/images/products/4550723032759/4550723032759_1260.jpg",
@@ -5742,7 +5800,6 @@
     "XXL"
    ],
    "colors": [
-    "그레이",
     "다크네이비 패턴",
     "블랙",
     "화이트 보더"
@@ -5919,99 +5976,215 @@
    "first_seen": "2026-12-26",
    "last_drop_at": "2026-12-26 12:36",
    "sale_date": "2026-12-26 12:36"
+  },
+  {
+   "id": "muji-1004254",
+   "pids": [
+    1004254
+   ],
+   "name": "UV 컷 강연 코튼 5부소매 스웨터",
+   "cat": "의류",
+   "sub": "니트",
+   "gender": "WOMEN",
+   "price": 25900,
+   "old": 29900,
+   "sizes": [
+    "S"
+   ],
+   "colors": [
+    "블랙"
+   ],
+   "img": "https://product.mujikorea.co.kr/images/products/4550723002547/4550723002547_1260.jpg",
+   "flags": [
+    "LAST PIECE",
+    "가격인하",
+    "품절임박"
+   ],
+   "url": "https://mujikorea.co.kr/products/view/1004254",
+   "saving": 4000,
+   "discount": 13.4,
+   "thumb": "thumbs/muji-1004254.jpg",
+   "first_seen": "2027-01-01",
+   "last_drop_at": "2027-01-01 10:54",
+   "sale_date": "2027-01-01 10:54"
   }
  ],
  "specials": {
   "new": [
    {
-    "id": "muji-1001625",
+    "id": "muji-101599",
     "pids": [
-     1001625
+     101599
     ],
-    "name": "발수 후드 재킷",
+    "name": "블렌드 에센셜 오일 귀가 10ml",
+    "cat": "뷰티",
+    "sub": "아로마",
+    "gender": "",
+    "price": 8900,
+    "old": 17900,
+    "discount": 50.3,
+    "saving": 9000,
+    "sizes": [],
+    "colors": [],
+    "thumb": "thumbs/muji-101599.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/8809765602632/NEW/8809765602632.png",
+    "url": "https://mujikorea.co.kr/products/view/101599",
+    "sale_date": "2027-01-01 10:54"
+   },
+   {
+    "id": "muji-1003391",
+    "pids": [
+     1003391
+    ],
+    "name": "남성 스웨트 긴소매 룸 웨어 세트",
     "cat": "의류",
-    "sub": "아우터",
+    "sub": "홈웨어",
     "gender": "MEN",
-    "price": 39900,
+    "price": 29900,
     "old": 49900,
-    "discount": 20.0,
-    "saving": 10000,
+    "discount": 40.1,
+    "saving": 20000,
     "sizes": [
-     "XXL"
+     "M",
+     "XL"
     ],
     "colors": [
-     "아이보리"
+     "베이지",
+     "블랙"
     ],
-    "thumb": "thumbs/muji-1001625.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4547315496457/4547315496457_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/1001625",
-    "sale_date": "2026-12-31 10:47"
+    "thumb": "thumbs/muji-1003391.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4548076460312/4548076460312_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/1003391",
+    "sale_date": "2027-01-01 10:54"
+   },
+   {
+    "id": "muji-97939",
+    "pids": [
+     97939
+    ],
+    "name": "남성 발열면 크루넥 반소매 티셔츠",
+    "cat": "의류",
+    "sub": "이너웨어",
+    "gender": "MEN",
+    "price": 9900,
+    "old": 14900,
+    "discount": 33.6,
+    "saving": 5000,
+    "sizes": [
+     "M"
+    ],
+    "colors": [
+     "블랙"
+    ],
+    "thumb": "thumbs/muji-97939.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550583073695/4550583073695_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/97939",
+    "sale_date": "2027-01-01 10:54"
+   },
+   {
+    "id": "muji-98000",
+    "pids": [
+     98000
+    ],
+    "name": "남성 정전기 발생이 적은 화이버 긴소매 파자마",
+    "cat": "의류",
+    "sub": "홈웨어",
+    "gender": "MEN",
+    "price": 49900,
+    "old": 69900,
+    "discount": 28.6,
+    "saving": 20000,
+    "sizes": [
+     "L"
+    ],
+    "colors": [
+     "카키"
+    ],
+    "thumb": "thumbs/muji-98000.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550584009495/4550584009495_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/98000",
+    "sale_date": "2027-01-01 10:54"
+   },
+   {
+    "id": "muji-1004254",
+    "pids": [
+     1004254
+    ],
+    "name": "UV 컷 강연 코튼 5부소매 스웨터",
+    "cat": "의류",
+    "sub": "니트",
+    "gender": "WOMEN",
+    "price": 25900,
+    "old": 29900,
+    "discount": 13.4,
+    "saving": 4000,
+    "sizes": [
+     "S"
+    ],
+    "colors": [
+     "블랙"
+    ],
+    "thumb": "thumbs/muji-1004254.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550723002547/4550723002547_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/1004254",
+    "sale_date": "2027-01-01 10:54"
    }
   ],
   "drops": [],
   "gone": [
    {
-    "id": "muji-1002155",
+    "id": "muji-98889",
     "pids": [
-     1002155
+     98889
     ],
-    "name": "케이폭 혼방 데님 블루종",
+    "name": "면 플란넬 매트리스 커버 라이트그레이 D",
+    "cat": "침구",
+    "sub": "침구",
+    "gender": "",
+    "price": 34900,
+    "old": 49900,
+    "discount": 30.1,
+    "sizes": [
+     "D"
+    ],
+    "colors": [
+     "라이트그레이"
+    ],
+    "thumb": "thumbs/muji-98889.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550584274220/4550584274220_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/98889",
+    "reason": "sold_out",
+    "prev_price": 34900,
+    "current_price": null,
+    "in_stock": false,
+    "current_sizes": []
+   },
+   {
+    "id": "muji-95809",
+    "pids": [
+     95809
+    ],
+    "name": "캐시미어 혼방 체스터 코트",
     "cat": "의류",
     "sub": "아우터",
     "gender": "MEN",
-    "price": 69900,
-    "old": 79900,
-    "discount": 12.5,
+    "price": 199000,
+    "old": 349000,
+    "discount": 43.0,
     "sizes": [
-     "M",
-     "L",
      "XL"
     ],
     "colors": [
-     "다크네이비",
-     "블루"
+     "다크브라운"
     ],
-    "thumb": "thumbs/muji-1002155.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4547315499885/4547315499885_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/1002155",
-    "reason": "sale_ended",
-    "prev_price": 69900,
-    "current_price": 79900,
-    "in_stock": true,
-    "current_sizes": [
-     "M",
-     "L",
-     "XL"
-    ]
-   },
-   {
-    "id": "muji-95706",
-    "pids": [
-     95706
-    ],
-    "name": "케이폭 혼방 와이드 팬츠",
-    "cat": "의류",
-    "sub": "팬츠",
-    "gender": "MEN",
-    "price": 49900,
-    "old": 59900,
-    "discount": 16.7,
-    "sizes": [
-     "S"
-    ],
-    "colors": [
-     "머스터드"
-    ],
-    "thumb": "thumbs/muji-95706.jpg",
-    "img": "https://product.mujikorea.co.kr/images/products/4550584218521/4550584218521_1260.jpg",
-    "url": "https://mujikorea.co.kr/products/view/95706",
-    "reason": "sale_ended",
-    "prev_price": 49900,
-    "current_price": 59900,
-    "in_stock": true,
-    "current_sizes": [
-     "S"
-    ]
+    "thumb": "thumbs/muji-95809.jpg",
+    "img": "https://product.mujikorea.co.kr/images/products/4550584371431/4550584371431_1260.jpg",
+    "url": "https://mujikorea.co.kr/products/view/95809",
+    "reason": "sold_out",
+    "prev_price": 199000,
+    "current_price": null,
+    "in_stock": false,
+    "current_sizes": []
    }
   ]
  }
