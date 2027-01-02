@@ -1,8 +1,8 @@
 {
- "captured_at": "2027-01-01 19:39 KST",
- "captured_at_iso": "2027-01-01T19:39:28+09:00",
- "label": "1/1 19:39 최종",
- "count": 188,
+ "captured_at": "2027-01-02 19:24 KST",
+ "captured_at_iso": "2027-01-02T19:24:08+09:00",
+ "label": "1/2 19:24 최종",
+ "count": 185,
  "products": {
   "muji-95671": {
    "id": "muji-95671",
@@ -571,24 +571,6 @@
    "thumb": "thumbs/muji-101597.jpg",
    "img": "https://product.mujikorea.co.kr/images/products/8809765602656/NEW/8809765602656.jpg",
    "url": "https://mujikorea.co.kr/products/view/101597"
-  },
-  "muji-101599": {
-   "id": "muji-101599",
-   "pids": [
-    101599
-   ],
-   "name": "블렌드 에센셜 오일 귀가 10ml",
-   "cat": "뷰티",
-   "sub": "아로마",
-   "gender": "",
-   "price": 8900,
-   "old": 17900,
-   "discount": 50.3,
-   "sizes": [],
-   "colors": [],
-   "thumb": "thumbs/muji-101599.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/8809765602632/NEW/8809765602632.png",
-   "url": "https://mujikorea.co.kr/products/view/101599"
   },
   "muji-101600": {
    "id": "muji-101600",
@@ -1386,28 +1368,6 @@
    "thumb": "thumbs/muji-1003026.jpg",
    "img": "https://product.mujikorea.co.kr/images/products/4547315876907/4547315876907_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1003026"
-  },
-  "muji-1003031": {
-   "id": "muji-1003031",
-   "pids": [
-    1003031
-   ],
-   "name": "자연 그대로의 야크 크루넥 스웨터",
-   "cat": "의류",
-   "sub": "니트",
-   "gender": "MEN",
-   "price": 74900,
-   "old": 149000,
-   "discount": 49.7,
-   "sizes": [
-    "M"
-   ],
-   "colors": [
-    "다크브라운"
-   ],
-   "thumb": "thumbs/muji-1003031.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4547315880034/4547315880034_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/1003031"
   },
   "muji-95831": {
    "id": "muji-95831",
@@ -2500,11 +2460,10 @@
    "colors": [
     "라이트옐로우",
     "모카브라운",
-    "블랙",
     "오프화이트"
    ],
    "thumb": "thumbs/muji-1003538.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4548076628576/4548076628576_1260.jpg",
+   "img": "https://product.mujikorea.co.kr/images/products/4548076628514/4548076628514_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1003538"
   },
   "muji-1004298": {
@@ -2568,8 +2527,7 @@
    "old": 29900,
    "discount": 33.4,
    "sizes": [
-    "M",
-    "L"
+    "M"
    ],
    "colors": [
     "그레이",
@@ -2815,7 +2773,6 @@
     1006290,
     1006294,
     1006295,
-    1006296,
     1006297
    ],
    "name": "면 플란넬 베개 커버",
@@ -2832,7 +2789,6 @@
     "그레이",
     "그린 체크",
     "다크차콜그레이 체크",
-    "라이트브라운",
     "오렌지 체크"
    ],
    "thumb": "thumbs/g-35a0382265.jpg",
@@ -3370,28 +3326,6 @@
    "thumb": "thumbs/muji-1006067.jpg",
    "img": "https://product.mujikorea.co.kr/images/products/4550723473026/4550723473026_1260.jpg",
    "url": "https://mujikorea.co.kr/products/view/1006067"
-  },
-  "muji-98000": {
-   "id": "muji-98000",
-   "pids": [
-    98000
-   ],
-   "name": "남성 정전기 발생이 적은 화이버 긴소매 파자마",
-   "cat": "의류",
-   "sub": "홈웨어",
-   "gender": "MEN",
-   "price": 49900,
-   "old": 69900,
-   "discount": 28.6,
-   "sizes": [
-    "L"
-   ],
-   "colors": [
-    "카키"
-   ],
-   "thumb": "thumbs/muji-98000.jpg",
-   "img": "https://product.mujikorea.co.kr/images/products/4550584009495/4550584009495_1260.jpg",
-   "url": "https://mujikorea.co.kr/products/view/98000"
   },
   "muji-1002076": {
    "id": "muji-1002076",
